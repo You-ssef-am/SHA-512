@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sha256-tool"
+version = "0.1.0"
+description = "Interactive SHA-256 CLI hasher for text and files"
+requires-python = ">=3.8"
+
+[project.scripts]
+mon-sha256 = "sha256_tool:main"
