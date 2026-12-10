@@ -17,9 +17,8 @@ No `hashlib`, no third-party packages. Just the algorithm from [FIPS 180-4](http
 ## 🚀 Installation
 
 ```bash
-git clone https://github.com/<your-username>/<your-repo>.git
-cd <your-repo>
-pip install .
+git clone https://github.com/You-ssef-am/SHA-512.git
+cd SHA-512
 ```
 
 Requires **Python 3.8+**.
